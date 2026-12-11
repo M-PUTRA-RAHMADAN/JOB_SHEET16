@@ -1,4 +1,4 @@
-# JOBSHEET 14 — RECURSIVE FUNCTIONS
+# JOBSHEET 16 — RECURSIVE FUNCTIONS
 
 **Student Identity:**
 * **Name:** Muhammad Putra Rahmadan
@@ -8,7 +8,7 @@
 ## Project Structure
 
 ```text
-Jobsheet14-Recursion23/
+Jobsheet16-Recursion23/
 ├── README.md
 ├── Experiment1Factorial23.java       (recursive and iterative factorial)
 ├── Experiment2Power23.java           (recursive and iterative power)
